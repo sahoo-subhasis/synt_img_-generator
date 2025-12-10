@@ -1,0 +1,82 @@
+{
+  "default": {
+    "mrp_range": [10, 1000],
+    "mrp_endings": [".00", ".50", ".99", ""],
+    "expiry_type": "months",
+    "expiry_range": [1, 12],
+    "expiry_formats": ["%d/%m/%Y", "%m/%Y", "%b %Y", "%Y-%m-%d"],
+    "batch_prefix": "B",
+    "extra_fields": ["brand"],
+    "brands": ["BrandX"]
+  },
+  "bread": {
+    "mrp_range": [20, 60],
+    "mrp_endings": [".00", ".50", ".99", ""],
+    "expiry_type": "days",
+    "expiry_range": [3, 7],
+    "expiry_formats": ["%d/%m/%Y", "%d-%m-%Y"],
+    "batch_prefix": "B",
+    "extra_fields": ["brand", "weight"],
+    "brands": ["FarmFresh", "BakeHouse", "DailyBread"]
+  },
+  "milk": {
+    "mrp_range": [25, 80],
+    "mrp_endings": [".00", ".50", ".99", ""],
+    "expiry_type": "days",
+    "expiry_range": [2, 7],
+    "expiry_formats": ["%d/%m/%Y", "%m/%Y"],
+    "batch_prefix": "LOT-",
+    "extra_fields": ["brand", "fat_percent", "volume_ml"],
+    "brands": ["DailyDairy", "FreshMilkCo", "PureFarm"]
+  },
+  "biscuit": {
+    "mrp_range": [5, 50],
+    "mrp_endings": [".00", ".50", ".99", ""],
+    "expiry_type": "months",
+    "expiry_range": [3, 12],
+    "expiry_formats": ["%m/%Y", "%b %Y"],
+    "batch_prefix": "BATCH-",
+    "extra_fields": ["brand", "net_weight", "flavour"],
+    "brands": ["CrispBite", "SweetCrunch", "SnackTime"]
+  },
+  "snacks": {
+    "mrp_range": [10, 150],
+    "mrp_endings": [".00", ".50", ".99", ""],
+    "expiry_type": "months",
+    "expiry_range": [3, 12],
+    "expiry_formats": ["%m/%Y", "%b %Y"],
+    "batch_prefix": "CHP-",
+    "extra_fields": ["brand", "net_weight", "flavour"],
+    "brands": ["Crunchy", "SaltNSpice", "Chipster"]
+  },
+  "chocolate": {
+    "mrp_range": [10, 200],
+    "mrp_endings": [".00", ".50", ".99", ""],
+    "expiry_type": "months",
+    "expiry_range": [6, 36],
+    "expiry_formats": ["%m/%Y", "%b %Y", "%Y-%m-%d"],
+    "batch_prefix": "CHOC-",
+    "extra_fields": ["brand", "net_weight", "cocoa_percent", "flavour"],
+    "brands": ["ChocoDelight", "CocoaLand", "SweetTooth"]
+  },
+  "juice": {
+    "mrp_range": [30, 150],
+    "mrp_endings": [".00", ".50", ".99", ""],
+    "expiry_type": "months",
+    "expiry_range": [6, 18],
+    "expiry_formats": ["%m/%Y", "%b %Y"],
+    "batch_prefix": "J-",
+    "extra_fields": ["brand", "volume_ml", "flavour"],
+    "brands": ["JuiceLand", "FruitSplash", "Vitaboost"]
+  },
+  "yogurt": {
+    "mrp_range": [15, 80],
+    "mrp_endings": [".00", ".50", ".99", ""],
+    "expiry_type": "days",
+    "expiry_range": [7, 30],
+    "expiry_formats": ["%d/%m/%Y", "%m/%Y"],
+    "batch_prefix": "YG-",
+    "extra_fields": ["brand", "fat_percent", "volume_ml"],
+    "brands": ["Yumi", "FreshCup", "DahiDelight"]
+  }
+}

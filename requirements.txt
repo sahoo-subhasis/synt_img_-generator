@@ -1,0 +1,11 @@
+requests
+beautifulsoup4
+lxml
+pillow
+numpy
+urllib3
+pytesseract
+opencv-python
+streamlit
+python-dotenv
+easyocr
